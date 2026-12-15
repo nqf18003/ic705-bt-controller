@@ -10,7 +10,7 @@ Icom IC-705 に Bluetooth（BLE）で接続し、ブラウザーから操作す�
 
 ## 使えるもの
 - Android の Chrome、パソコンの Chrome・Edge（Web Bluetooth に対応したブラウザー）
-- iPhone・iPad の Safari は Web Bluetooth に対応していないので使えません。
+- iPhone・iPad では使えません。Safari だけでなく、Chrome・Edge などどのブラウザーも中身は Safari と同じ仕組みで、Web Bluetooth に対応していないためです。
 
 ## できること
 - 周波数の表示・コピー、つまみで周波数を合わせる（本体の TS と連動）、ダイヤルロック
@@ -88,7 +88,7 @@ A simple web page that connects to an Icom IC-705 over Bluetooth LE and controls
 
 ## Requirements
 - Chrome on Android, or Chrome / Edge on a PC (browsers with Web Bluetooth)
-- Safari on iPhone / iPad does not support Web Bluetooth.
+- It does not work on iPhone / iPad. Not only Safari but every browser there (Chrome, Edge and others) runs on the same engine as Safari, which does not support Web Bluetooth.
 
 ## Features
 - Frequency display and copy, tuning knob (follows the TS of the radio), dial lock
