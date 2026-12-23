@@ -76,6 +76,9 @@ Icom IC-705 に Bluetooth（BLE）で接続し、ブラウザーから操作す�
 - 個人が作ったもので、Icom とは関係ありません。使うときは自己責任でお願いします。
 - 無線機との BLE の接続のしかたは、公開されている SatHunter と K7MDL2 の IC-705-BLE-Serial-Example を参考にしました。
 
+## ライセンス
+MIT License（[LICENSE](LICENSE)）
+
 ---
 
 # IC-705 Bluetooth Controller (for CW)
@@ -153,3 +156,6 @@ If you operate the page before the display updates, it may act on the old value.
 ## Notes
 - This is a personal project and is not affiliated with Icom. Use at your own risk.
 - The BLE connection method is based on the public SatHunter and K7MDL2 IC-705-BLE-Serial-Example projects.
+
+## License
+MIT License ([LICENSE](LICENSE))
