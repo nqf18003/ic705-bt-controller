@@ -157,3 +157,6 @@ pre { font-size: .75rem; max-height: 240px; overflow: auto; white-space: pre-wra
 body.loading .tune, body.loading section.dtx { pointer-events: none; opacity: .5; }
 
 [hidden] { display: none !important; }
+/* 新しい版への案内 */
+.moved { margin: 0 0 12px; padding: 10px 12px; border: 1px solid var(--accent); border-radius: 8px; font-size: .9rem; line-height: 1.5; }
+.moved a { font-weight: 700; white-space: nowrap; }

@@ -5,6 +5,9 @@
 const TEXTS = {
   // 画面
   title:        ['IC-705 Bluetooth コントローラー (for CW)', 'IC-705 Bluetooth Controller (for CW)'],
+  moved:        ['USB・Bluetooth 両対応の新しい版があります（設定は初回に引き継ぎ）。今後の更新は新しい版だけです。',
+                 'A new version supports both USB and Bluetooth (settings are carried over on first use). Only the new version will be updated.'],
+  movedLink:    ['新しい版を開く', 'Open the new version'],
   copy:         ['周波数をコピー', 'Copy frequency'],
   copyK:        ['×1000 をコピー', 'Copy ×1000'],
   copied:       ['コピーしました', 'Copied'],

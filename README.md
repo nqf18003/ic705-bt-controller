@@ -1,5 +1,8 @@
 # IC-705 Bluetooth コントローラー (for CW)
 
+> **新しい版があります: [IC-705 USB/Bluetooth コントローラー](https://nqf18003.github.io/ic705-controller/)**
+> USB・Bluetooth の両方に対応し、設定は初回に引き継ぎます。今後の更新は新しい版だけです。
+
 **▶ 使う（公開ページ）: https://nqf18003.github.io/ic705-bt-controller/**
 
 **⬇ ダウンロード（パソコン用 zip。インターネットが無くても使える）: https://github.com/nqf18003/ic705-bt-controller/releases/latest**
@@ -82,6 +85,9 @@ MIT License（[LICENSE](LICENSE)）
 ---
 
 # IC-705 Bluetooth Controller (for CW)
+
+> **A new version is available: [IC-705 USB/Bluetooth Controller](https://nqf18003.github.io/ic705-controller/)**
+> It supports both USB and Bluetooth, and carries over your settings on first use. Only the new version will be updated.
 
 **▶ Open the page: https://nqf18003.github.io/ic705-bt-controller/**
 
