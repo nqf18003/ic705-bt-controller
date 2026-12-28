@@ -13,7 +13,8 @@ Icom IC-705 に Bluetooth（BLE）で接続し、ブラウザーから操作す�
 
 ## 使えるもの
 - Android の Chrome、パソコンの Chrome・Edge（Web Bluetooth に対応したブラウザー）
-- iPhone・iPad では使えません。Safari だけでなく、Chrome・Edge などどのブラウザーも中身は Safari と同じ仕組みで、Web Bluetooth に対応していないためです。
+- iPad では、新しい版の [IC-705 USB/Bluetooth コントローラー](https://nqf18003.github.io/ic705-controller/) を [Bluefy](https://apps.apple.com/app/id1492822055)（Web Bluetooth 対応ブラウザー）で開いてください（Bluetooth 接続のみ。実機で確認）。このページは iPad では未確認です。
+- iPhone の Bluefy は未確認です。iPhone・iPad の Safari・Chrome・Edge などは、Web Bluetooth に対応していないため使えません。
 
 ## できること
 - 周波数の表示・コピー、つまみで周波数を合わせる（本体の TS と連動）、ダイヤルロック
@@ -97,7 +98,8 @@ A simple web page that connects to an Icom IC-705 over Bluetooth LE and controls
 
 ## Requirements
 - Chrome on Android, or Chrome / Edge on a PC (browsers with Web Bluetooth)
-- It does not work on iPhone / iPad. Not only Safari but every browser there (Chrome, Edge and others) runs on the same engine as Safari, which does not support Web Bluetooth.
+- On iPad, open the new version, [IC-705 USB/Bluetooth Controller](https://nqf18003.github.io/ic705-controller/), in the [Bluefy](https://apps.apple.com/app/id1492822055) browser, which supports Web Bluetooth (Bluetooth only; tested with a real IC-705). This page itself is untested on iPad.
+- Bluefy on iPhone is untested. Safari, Chrome, Edge and similar browsers on iPhone / iPad do not work, because they do not support Web Bluetooth.
 
 ## Features
 - Frequency display and copy, tuning knob (follows the TS of the radio), dial lock
